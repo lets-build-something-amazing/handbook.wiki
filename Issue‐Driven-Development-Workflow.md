@@ -58,24 +58,65 @@ gh issue develop <issue-number> -c
 
 *\[Screenshot: The VS Code integrated terminal showing the `gh issue develop` command being executed and the success output.\]*
 
-## Step 5: Write Code and Push
+## Step 5: Safely Pausing Your Work Mid-Task
 
-Do your development work as usual. When you are ready to save your work to GitHub:
+If you need to stop working for the day or switch contexts, you can safely close your Codespace browser tab—it will automatically suspend and save your uncommitted files. 
 
-1. Stage and commit your changes:
+However, for **absolute certainty** that you will not lose work (e.g., if your workspace is accidentally deleted or needs a rebuild), you should commit and push your Work In Progress (WIP) to GitHub.
+
+1. Stage and commit your current state as a WIP:
 
    ```bash
    git add .
-   git commit -m "Brief description of the work done"
+   git commit -m "WIP: [brief description of where you left off]"
    ```
 
-2. Push your new branch to the remote repository:
+2. Push the WIP commit to GitHub:
 
    ```bash
    git push -u origin HEAD
    ```
 
-## Step 6: Create the Pull Request (PR)
+**How to double-check your work is 100% safe:**
+* **Check Locally:** Run `git status` in your terminal. It should respond with `nothing to commit, working tree clean`.
+* **Check Remotely:** Go to the repository page on GitHub.com, change the branch dropdown to your active branch, and verify your new "WIP" commit is visible at the top of the file list. Once confirmed, you can safely close out knowing everything is backed up!
+
+*\[Screenshot: The GitHub repository page with the branch dropdown set to the working branch, highlighting a recent "WIP" commit message in the file list.\]*
+
+## Step 6: Resuming Your Work (The Right Way)
+
+If you step away and your Codespace is deleted, or if you need to start fresh, **do not boot a new Codespace from your feature branch.** Doing so bypasses the prebuild cache and will take several minutes to load. 
+
+To resume work quickly:
+
+1. Boot a new Codespace from the **`main`** branch (just like you did in Step 3).
+2. Once it loads in seconds, open the terminal and pull down the branch you previously pushed:
+
+   ```bash
+   git fetch
+   git checkout <your-branch-name>
+   ```
+
+*(Note: If you simply resumed an existing, suspended Codespace from your dashboard, you will likely already be on your correct branch. You can verify this by running `git status`.)*
+
+## Step 7: Finish Your Code and Push
+
+When your development work is completely finished and tested, save it to GitHub:
+
+1. Stage and commit your final changes:
+
+   ```bash
+   git add .
+   git commit -m "Brief description of the completed work"
+   ```
+
+2. Push the final commits to your remote branch:
+
+   ```bash
+   git push origin HEAD
+   ```
+
+## Step 8: Create the Pull Request (PR)
 
 Now that your code is pushed, you need to create a Pull Request to merge it back into `main`.
 
@@ -87,11 +128,11 @@ Now that your code is pushed, you need to create a Pull Request to merge it back
 
 *\[Screenshot: The "Open a pull request" page on GitHub, highlighting the "Resolves #123" text in the description box and the linked issue in the right-hand sidebar.\]*
 
-## Step 7: Clean Up (Delete the Workspace)
+## Step 9: Clean Up (Delete the Workspace)
 
 Once your PR is submitted (or after it is reviewed and merged), you no longer need the Codespace. Codespaces consume compute hours and storage quotas, so it is best practice to delete them when you are done.
 
-1. Go to your GitHub Codespaces dashboard: [https://github.com/codespaces](https://github.com/codespaces)
+1. Go to your GitHub Codespaces dashboard: <https://github.com/codespaces>
 
 2. Find the Codespace you just used for this ticket.
 
