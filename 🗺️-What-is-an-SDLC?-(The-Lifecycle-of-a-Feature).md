@@ -46,6 +46,8 @@ Want to dig deeper into how the pros do this? Here are some fantastic, beginner-
 
 * **The Robots:** [What is CI/CD? by Red Hat](https://www.redhat.com/en/topics/devops/what-is-ci-cd) (A fantastic plain-English explanation of automation).
 
-* **The Testing:** [Software Testing for Beginners by FreeCodeCamp](https://www.freecodecamp.org/news/software-testing-beginners-guide/) (Explains unit vs. integration testing in depth).
+* **Unit Testing:** [Engineering Fundamentals Playbook](https://microsoft.github.io/code-with-engineering-playbook/automated-testing/unit-testing/)
+
+* **Integration Testing:** [Engineering Fundamentals Playbook](https://microsoft.github.io/code-with-engineering-playbook/automated-testing/integration-testing/)
 
 > 🧪 **A Note on Experimentation:** While these resources outline standard industry practices, you will have the freedom to experiment here! We want you to get a feel for how these processes work so you can formulate your own opinion on what works best for *you*. For example, I have done development work using almost all of the Agile frameworks explained in the Atlassian link above. I've found that if I am just as meticulous about my planning as I am about my work, my personal preference for development is actually **Kanban**—even though it is often listed as a process favored by IT or HR. We will figure out our own perfect rhythm together!
