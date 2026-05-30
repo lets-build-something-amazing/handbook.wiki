@@ -2,7 +2,9 @@
 
 One of the most common questions from beginners is: *"What programming language do I need to know?"* Because we haven't decided what we are building yet, we haven't decided what tech we will use! That decision will be made by the community.
 
-However, to give you an idea of what a modern, cloud-based application looks like, here is a breakdown of the *layers* of technology we will likely be choosing from, and the specific tools developers use every day to interact with them:
+However, to give you an idea of what a modern, cloud-based application looks like, here is a breakdown of the *layers* of technology we will likely be choosing from, and the specific tools developers use every day to interact with them.
+
+> NOTE:  You may find this intimidating at first when you see just how much goes into a modern web / cloud-based application, but don't worry.  Very few people have mastered all of it, and probably only slightly more become proficient at all layers of the stack.  Once you find one or a few things that interest you feel free to spend your time digging into them.  A good goal is to become deeply proficient in one or a few things, and to acquire a shallow but useful understanding across everything else.
 
 🎨 **1. The Frontend (The User Interface)**
 This is what the user sees and interacts with. In modern web development, this is built on a few core layers of abstraction:
@@ -25,7 +27,7 @@ This is what the user sees and interacts with. In modern web development, this i
 
   * *The Takeaway:* Think of these frameworks as robust wrappers around the DOM—they handle the heavy lifting of figuring out what needs to update on the screen automatically.
 
-* 🛠️ *Developer Tools:* You use a browser's built-in **Developer Tools (F12)** to inspect the DOM directly.
+* 🛠️ *Developer Tools:* You use a browser's built-in [Developer Tools (F12)](https://developer.chrome.com/docs/devtools) to inspect the DOM directly.
 
 ⚙️ **2. The Backend (The Brain/Logic)**
 This is the hidden server-side code. It handles business logic, security, and talking to the database.
