@@ -8,7 +8,7 @@ To ensure fast workspace startup times (by leveraging pre-built containers) and 
 
 Before writing any code, you need an issue to work on. This is our version of a Jira ticket.
 
-1. Navigate to the **Issues** tab at the top of the repository.
+1. Navigate to the **Issues** tab at the top of the repository you want to work in.
 
 2. Find the issue you want to work on and click on it.
 
