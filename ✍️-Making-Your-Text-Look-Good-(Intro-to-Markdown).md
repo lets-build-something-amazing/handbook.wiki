@@ -30,7 +30,7 @@ Discord adds fun, chat-focused formatting, like the ability to hide text behind 
 > 👉 **[Read the Official Discord Markdown Guide Here](https://support.discord.com/hc/en-us/articles/210298617-Markdown-Text-101-Chat-Formatting-Bold-Italic-Underline-)**
 
 🐙 **GitHub Markdown (GFM):**
-GitHub Flavored Markdown (GFM) is built specifically for engineering. It adds professional features that Discord doesn't support, like complex data tables, interactive task-list checkboxes (`- [x] Task done`), and collapsible sections.
+GitHub Flavored Markdown (GFM) is built specifically for engineering. It adds professional features that Discord doesn't support, like complex data tables, interactive [task-list](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#task-lists) checkboxes (`- [x] Task done`), and collapsible sections.
 
 > 👉 **[Read the Official GitHub Markdown Guide Here](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)**
 
