@@ -32,21 +32,25 @@ This is what the user sees and interacts with. In modern web development, this i
 ⚙️ **2. The Backend (The Brain/Logic)**
 This is the hidden server-side code. It handles business logic, security, and talking to the database.
 
-* **The Language:** The core programming language where the raw logic is written (e.g., [Python](https://www.python.org/), [Node.js](https://nodejs.org/), [Go](https://go.dev/), or [C# (.NET)](https://learn.microsoft.com/en-us/dotnet/csharp/)).
+* **The Language:** The core programming language where the raw logic is written (e.g., [Python](https://www.python.org/), [Node.js](https://nodejs.org/), [Go](https://go.dev/), [C# (.NET)](https://learn.microsoft.com/en-us/dotnet/csharp/)), or [Java](https://docs.oracle.com/en/java/javase/26/docs/api/index.html).
 
-  > 🧩 **A Note on Programming Paradigms:** Once a team picks a language, they have to decide *how* to organize their code. You will often hear developers debate three main philosophies:
+  > 🧩 **A Note on Programming Paradigms:** Once a team picks a language, they have to decide *how* to organize their code. You will often hear developers discuss four main philosophies:
 
-  > * **Procedural:** Writing code top-to-bottom, like a step-by-step recipe.
+  > * [Procedural](https://en.wikipedia.org/wiki/Procedural_programming): Writing code top-to-bottom, like a step-by-step recipe.
   >
-  > * **Object-Oriented (OOP):** Grouping data and actions into noun-like "Objects" (e.g., creating a `User` object that holds a name and has a `login()` action).
+  > * [Object-Oriented (OOP)](https://en.wikipedia.org/wiki/Object-oriented_programming): Grouping data and actions into noun-like "Objects" (e.g., creating a `User` object that holds a name and has a `login()` action).
   >
-  > * **Functional (FP):** Treating code like a mathematical assembly line, where data is passed through pure, isolated functions without modifying the original data.
+  > * [Functional (FP)](https://en.wikipedia.org/wiki/Functional_programming): Treating code like a mathematical assembly line, where data is passed through [pure functions](https://en.wikipedia.org/wiki/Pure_function) without modifying the original data.
+  >
+  > * [Declarative](https://en.wikipedia.org/wiki/Declarative_programming): a software development paradigm that focuses on what the program should accomplish rather than how to achieve it.
 
-* **The Framework:** Developers use backend frameworks (like [FastAPI](https://fastapi.tiangolo.com/) or [Django](https://www.djangoproject.com/) for Python, or [Express](https://expressjs.com/) for Node.js) to provide a robust, structured foundation for building web servers quickly.
+  > ** *Often you will find that projects that become large enough will run a combination of all 4 in different places within their code.*
+
+* **The Framework:** Developers use backend frameworks (like [FastAPI](https://fastapi.tiangolo.com/) or [Django](https://www.djangoproject.com/) for Python, or [Express](https://expressjs.com/) for Node.js), or the [Spring Framework](https://docs.spring.io/spring-framework/reference/index.html) for Java to provide a robust, structured foundation for building web servers quickly.
 
 * **Libraries:** Pre-written chunks of code you pull in to solve specific problems (like handling encryption or secure logins) instead of writing them from scratch.
 
-* 🔌 *A Note on APIs:* The Frontend talks to the Backend through an **API (Application Programming Interface)**! Think of it as a restaurant menu. The frontend "orders" data, and the backend "cooks" it up.
+* 🔌 *A Note on APIs:* The Frontend talks to the Backend through an [API (Application Programming Interface)](https://aws.amazon.com/what-is/api/)! Think of it as a restaurant menu. The frontend "orders" data, and the backend "cooks" it up.
 
 * 🛠️ *Developer Tools:* Backend engineers use API testing tools like [Postman](https://www.postman.com/) or [Insomnia](https://insomnia.rest/) to send fake "orders" to their code.
 
@@ -79,9 +83,9 @@ We want to learn modern AI workflows, likely integrating AI features where you "
 🚢 **7. DevOps & Kubernetes (Hosting & Scale)**
 How the app gets to the internet and survives a million users.
 
-* **Containers:** We pack the app into a standard box using [Docker](https://www.docker.com/) so it runs the same everywhere.
+* **Containers:** We pack the app into a standard box using a tool like [Docker](https://www.docker.com/) or [Podman](https://docs.podman.io/en/latest/) so it runs the same everywhere.
 
-* **Orchestration:** If our app goes viral, [Kubernetes](https://kubernetes.io/) acts like a traffic cop, cloning containers when traffic spikes and destroying them when it slows down.
+* **Orchestration:** If our app goes viral, [Kubernetes](https://kubernetes.io/docs/home/) acts like a traffic cop, cloning containers when traffic spikes and destroying them when it slows down.
 
 * **Pipelines (CI/CD):** We use tools like [GitHub Actions](https://github.com/features/actions) to automate testing and deployment.
 
