@@ -1,4 +1,3 @@
-**✍️ Making Your Text Look Good (Intro to Markdown)**
 
 Have you ever wondered how people make their text **bold**, *italic*, or look like a `fancy code block` without the luxury of a standard word processor application or rich text interface? 
 
