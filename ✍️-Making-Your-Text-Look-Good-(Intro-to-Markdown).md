@@ -1,6 +1,6 @@
 **✍️ Making Your Text Look Good (Intro to Markdown)**
 
-Have you ever wondered how people make their text **bold**, *italic*, or look like a `fancy code block`? 
+Have you ever wondered how people make their text **bold**, *italic*, or look like a `fancy code block` without the luxury of a standard word processor application or rich text interface? 
 
 They are using a lightweight markup language called **Markdown**. As a software engineer, Markdown is one of the most important secondary skills you can learn. It is the universal standard for writing documentation, README files, and communicating technical ideas across almost all developer platforms.
 
@@ -20,7 +20,7 @@ Here are the most common formatting tricks you will use every day in our communi
 
 *(Note: The backtick `\` \` key is usually located at the top left of your keyboard, right under the Escape key!)*
 
-### 📚 The Two Flavors (Discord vs. GitHub)
+### 📚 Two of the Flavors we'll be using (Discord vs. GitHub)
 
 While the basics of Markdown (like bold and italics) work exactly the same everywhere, different platforms add their own unique "flavors" and special features. Because we spend our time split between Discord and GitHub, you should be aware of the minor differences!
 
