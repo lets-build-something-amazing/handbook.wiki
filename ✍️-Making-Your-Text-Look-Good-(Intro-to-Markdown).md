@@ -25,7 +25,7 @@ Here are the most common formatting tricks you will use every day in our communi
 While the basics of Markdown (like bold and italics) work exactly the same everywhere, different platforms add their own unique "flavors" and special features. Because we spend our time split between Discord and GitHub, you should be aware of the minor differences!
 
 👾 **Discord Markdown:**
-Discord adds fun, chat-focused formatting, like the ability to hide text behind clickable [spoiler tags](https://support.discord.com/hc/en-us/articles/360022320632-Spoiler-Tags) (`||spoiler||`) or create headers in chat.
+Discord adds fun, chat-focused formatting, like the ability to hide text behind clickable [spoiler tags](https://support.discord.com/hc/en-us/articles/360022320632-Spoiler-Tags) `||insert spoiler here||` or create headers in chat.
 
 > 👉 **[Read the Official Discord Markdown Guide Here](https://support.discord.com/hc/en-us/articles/210298617-Markdown-Text-101-Chat-Formatting-Bold-Italic-Underline-)**
 
