@@ -86,7 +86,7 @@
 
 > Now that your changes were (a) staged, (b) committed, now you need to PUSH those changes using "git push" (eg. git push origin feature/add_rocket_emoji).  Be sure to push those changes to your branch.  What this does is it migrates your changes from within your codespace onto GitHub's server (where the repo is hosted).  The codespace is a separate "local" environment.  The "git commit" only ensured your changes were saved to your local version of the code.
 
-  - IMPORTANT:  Since workspaces are ephemeral, if you close your workspace without pushing your changes they will be lost.  So it is always suggested to periodically push changes (and definitely always at the end of your session).  Since GitHub allocates a healthy but fixed number of workspace hours you should always make a habit of deleting your workspace at the end of your coding session.  By pushing your changes back to GitHub you avoid the problem of losing your changes if your workspace is deleted.
+  - IMPORTANT:  Since codespaces are ephemeral, if you close your codespace without pushing your changes they will be lost.  So it is always suggested to periodically push changes (and definitely always at the end of your session).  Since GitHub allocates a healthy but fixed number of codespace hours you should always make a habit of deleting your codespace at the end of your coding session.  By pushing your changes back to GitHub you avoid the problem of losing your changes if your codespace is deleted.
 ---
 
 <img alt="17" src="https://github.com/user-attachments/assets/3b9f63e5-3140-4b38-b0ae-24ea1f2a10d2" />
