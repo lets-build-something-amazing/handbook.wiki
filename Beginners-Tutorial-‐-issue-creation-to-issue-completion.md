@@ -143,3 +143,8 @@
 <img alt="27" src="https://github.com/user-attachments/assets/51db54ff-0dec-431b-aee3-054c6963b790" />
 
 > Now you can return to the "Code" tab of the repo and see that your changes have been added to the shared branch.
+---
+
+<img alt="28" src="https://github.com/user-attachments/assets/bfce2bbd-a822-46fb-a8a9-02b23458fc58" />
+
+> Be sure to return to your codespaces on the repo to make sure it was successfully deleted
