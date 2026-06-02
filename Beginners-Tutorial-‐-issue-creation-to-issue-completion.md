@@ -44,7 +44,7 @@
 
 <img alt="9" src="https://github.com/user-attachments/assets/9d4e587f-fb5a-465a-9ef0-98afd5a00d6f" />
 
-> First you'll need to create your branch.  If the issue was tagged as a "feature" be sure to use that word at the beginning of your branch name followed by a slash and then a descriptive name for your branch based on what the ticket is meant to resolve. (e.g. "feature/add_rocket_emoji")
+> First you'll need to create your branch.  If the issue was tagged as a "feature" be sure to use that word at the beginning of your branch name followed by a slash and then a descriptive name for your branch based on what the ticket is meant to resolve. (e.g. `feature/add_rocket_emoji`)
 ---
 
 <img alt="10" src="https://github.com/user-attachments/assets/2007d387-d19e-4cce-8a77-539c4f9186a3" />
@@ -57,12 +57,12 @@
 
 <img alt="11" src="https://github.com/user-attachments/assets/57eb4aaa-446c-4fce-bec3-a3080a1be8f3" />
 
-> Type "git status" in your TERMINAL window at the bottom of the application window after you've made changes to see a list of all of the files you have made changes to.
+> Type `git status` in your TERMINAL window at the bottom of the application window after you've made changes to see a list of all of the files you have made changes to.
 ---
 
 <img alt="12" src="https://github.com/user-attachments/assets/4ede38bc-5bde-485a-ae18-05782bf92ee2" />
 
-> As a precaution, in case you made a lot of changes and need a quick refresher to see all of what you changed you can type "git diff"
+> As a precaution, in case you made a lot of changes and need a quick refresher to see all of what you changed you can type `git diff`
 ---
 
 <img alt="13" src="https://github.com/user-attachments/assets/53d534a8-fc84-47d3-8242-a833a67f1b86" />
@@ -72,19 +72,19 @@
 
 <img alt="14" src="https://github.com/user-attachments/assets/32ce0c84-4e10-4c68-870a-48c92352bb50" />
 
-> In order to officially make changes to the branch you need to "stage" those changes.  You do that with "git add [space-separated list of files you changed].  You can add as many filenames as you want to the command and you can run this command multiple times until all of your changes are staged.
-  - To view which files are staged / unstaged you can run "git status"
+> In order to officially make changes to the branch you need to "stage" those changes.  You do that with `git add [space-separated list of files you changed]`.  You can add as many filenames as you want to the command and you can run this command multiple times until all of your changes are staged.
+  - To view which files are staged / unstaged you can run `git status`
 ---
 
 <img alt="15" src="https://github.com/user-attachments/assets/63f71eb2-3196-4a89-8271-88886db3da54" />
 
-> To move your STAGED files into your branch you need to run "git commit"
-  - IMPORTANT:  Here (in the commit message) you should reference your ISSUE number.  Make sure the commit message says something like "Fixes #1" somewhere in your commit message.  As long as it exists somewhere within a commit message within your branch, when your code gets merged into the "main" branch it will automatically close the issue.  Since people can often forget to return to the issue to manually close it I suggest you do this as a precaution to ensure others will be able to see that the issue is resolved when the code is merged.
+> To move your STAGED files into your branch you need to run `git commit`
+  - IMPORTANT:  Here (in the commit message) you should reference your ISSUE number.  Make sure the commit message says something like `Fixes #1` somewhere in your commit message.  As long as it exists somewhere within a commit message within your branch, when your code gets merged into the "main" branch it will automatically close the issue.  Since people can often forget to return to the issue to manually close it I suggest you do this as a precaution to ensure others will be able to see that the issue is resolved when the code is merged.
 ---
 
 <img alt="16" src="https://github.com/user-attachments/assets/6c5d8866-d0a2-46bc-8431-2218f39363be" />
 
-> Now that your changes were (a) staged, (b) committed, now you need to PUSH those changes using "git push" (eg. git push origin feature/add_rocket_emoji).  Be sure to push those changes to your branch.  What this does is it migrates your changes from within your codespace onto GitHub's server (where the repo is hosted).  The codespace is a separate "local" environment.  The "git commit" only ensured your changes were saved to your local version of the code.
+> Now that your changes were (a) staged, (b) committed, now you need to PUSH those changes using "git push" (eg. `git push origin feature/add_rocket_emoji`).  Be sure to push those changes to your branch.  What this does is it migrates your changes from within your codespace onto GitHub's server (where the repo is hosted).  The codespace is a separate "local" environment.  The `git commit` only ensured your changes were saved to your local version of the code.
 
   - IMPORTANT:  Since codespaces are ephemeral, if you close your codespace without pushing your changes they will be lost.  So it is always suggested to periodically push changes (and definitely always at the end of your session).  Since GitHub allocates a healthy but fixed number of codespace hours you should always make a habit of deleting your codespace at the end of your coding session.  By pushing your changes back to GitHub you avoid the problem of losing your changes if your codespace is deleted.
 ---
@@ -121,13 +121,13 @@
 
 <img alt="23" src="https://github.com/user-attachments/assets/b343b280-621e-4d5f-8131-80d652800819" />
 
-> Once you've gotten a sufficient number of approvals you will see a "confirm merge" buton where you can officially merge your changes into the shared branch (whether that's "main" or "dev" or "staging", etc).  Right now the example is merging from the branch into "main" but "main" often represents the "root" branch that everything else is based on.  We will be adding a hierarchy of environments that the code changes will need to travel through.  This adds a bit of complexity that we will get into in a future tutorial.
+> Once you've gotten a sufficient number of approvals you will see a "confirm merge" button where you can officially merge your changes into the shared branch (whether that's `main` or `dev` or `staging`, etc).  Right now the example is merging from the branch into "main" but "main" often represents the "root" branch that everything else is based on.  We will be adding a hierarchy of environments that the code changes will need to travel through.  This adds a bit of complexity that we will get into in a future tutorial.
   - Click 'Confirm merge'
 ---
 
 <img alt="24" src="https://github.com/user-attachments/assets/0a7d6588-2bad-4a97-a751-3b598b3be505" />
 
-> That will change the status of your PR from "Open" to "Merged".
+> That will change the status of your PR from `Open` to `Merged`.
 ---
 
 <img alt="25" src="https://github.com/user-attachments/assets/a4049d85-9993-436f-82af-6d52976aca81" />
@@ -137,7 +137,7 @@
 
 <img alt="26" src="https://github.com/user-attachments/assets/d0339dda-365a-4378-8c05-c53726720669" />
 
-> Now when you return to the "Issues" tab you'll see that your ticket was automatically moved to the list of "Closed" issues. (because of the commit message "Closes #[my issue number here]"
+> Now when you return to the "Issues" tab you'll see that your ticket was automatically moved to the list of "Closed" issues. (because of the commit message `Closes #[my issue number here]`
 ---
 
 <img alt="27" src="https://github.com/user-attachments/assets/51db54ff-0dec-431b-aee3-054c6963b790" />
